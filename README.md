@@ -41,8 +41,8 @@ The R² is high for every model, including the baseline, because the best predic
 ## Run it
 
 ```bash
-git clone https://github.com/SanskaarChauhan/Stock_Market_Project_DSML.git
-cd Stock_Market_Project_DSML
+git clone https://github.com/SanskaarChauhan/nse-stock-analysis-ml.git
+cd nse-stock-analysis-ml
 python -m venv stockenv && source stockenv/bin/activate   # Windows: stockenv\Scripts\activate
 pip install -r requirements.txt
 jupyter notebook
